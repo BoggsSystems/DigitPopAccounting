@@ -1,0 +1,15 @@
+{
+  "name": "digitpop-accounting",
+  "version": "1.0.0",
+  "description": "AI-Native Real-Time Double-Entry Accounting & Financial Ledger for Boggs Systems Corporation",
+  "main": "src/ledger.js",
+  "scripts": {
+    "start": "node src/ledger.js",
+    "test": "node test_accounting_engine.mjs"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "stripe": "^16.2.0"
+  }
+}
